@@ -24,3 +24,4 @@
 * [Visual Studio extension for Conan](https://github.com/bincrafters/conan-vs-extension)
 * [git-ws](https://github.com/bincrafters/git-ws)
 * [conan config](https://github.com/bincrafters/conan-config)
+* [Azure demo](https://github.com/bincrafters/azure-iot-sdk-demo-conan)
