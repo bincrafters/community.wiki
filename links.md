@@ -14,3 +14,7 @@
 * [bincrafters patreon](https://www.patreon.com/bincrafters)
 * [conan wishlist](https://github.com/conan-io/wishlist/issues)
 * [conan center submission guidelines](http://docs.conan.io/en/latest/packaging/bintray/conan_center_guide.html)
+
+# other projects (non-packages)
+
+* [Visual Studio extension for Conan](https://github.com/bincrafters/conan-vs-extension)
