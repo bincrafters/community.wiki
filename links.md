@@ -1,0 +1,16 @@
+# trello
+
+* [conan active packages](https://trello.com/b/x2CLxpaI/conan-active-packages)
+* [package backlog](https://trello.com/b/iFeFCPwa/conanio-package-backlog-looking-for-contributors)
+* [package guidelines](https://trello.com/b/DOcjM1rt/package-guidelines)
+* [boost](https://trello.com/b/xHH5FJeB/conan-boost)
+* [Qt](https://trello.com/b/RUPm8fex/conan-qt)
+
+# misc
+
+* [bincrafters tracking](https://docs.google.com/spreadsheets/u/1/d/1RAqqtgLKTgXDpmfXyUHJtCeO2CZNMUfUZMCL0t8BzsA/edit?usp=sheets_home&ths=true)
+* [bincrafters blog](https://bincrafters.github.io/)
+* [bincrafters twitter](https://twitter.com/bincrafters)
+* [bincrafters patreon](https://www.patreon.com/bincrafters)
+* [conan wishlist](https://github.com/conan-io/wishlist/issues)
+* [conan center submission guidelines](http://docs.conan.io/en/latest/packaging/bintray/conan_center_guide.html)
