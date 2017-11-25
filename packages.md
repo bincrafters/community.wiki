@@ -15,7 +15,7 @@
 * [libtiff](https://github.com/bincrafters/conan-libtiff)
 * [libwebp](https://github.com/bincrafters/conan-libwebp)
 * [giflib](https://github.com/bincrafters/conan-giflib)
-* [lcms](https://github.com/bincrafters/conan-lsmc)
+* [lcms](https://github.com/bincrafters/conan-lcms)
 
 # SQL and databases
 
