@@ -18,6 +18,7 @@
 # template projects
 
 * [conan templates](https://github.com/bincrafters/conan-templates)
+* [conan README.md generator](https://github.com/bincrafters/conan-readme-generator)
 
 # other projects (non-packages)
 
