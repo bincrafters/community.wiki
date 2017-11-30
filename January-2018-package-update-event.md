@@ -20,6 +20,7 @@ Bincrafters team will be updating majority of recipes in order to ensure nothing
 
 ## Cosmetic
 * new default content on README's, probably just link to Community page
+* on github repositories, use website field (point to community page)
 * add link to `community repo`
 * change licensing in conanfile to name
 * replace version-specific bintray badge in readme with latest (maybe)
