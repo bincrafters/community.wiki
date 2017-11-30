@@ -2,13 +2,25 @@ Conan 1.0 gonna be released somewhen in December 2017 / January 2017, introducin
 Bincrafters team will be updating majority of recipes in order to ensure nothing is broken.
 
 # check list
-
+## Functional
 * ensure `import os` statement is used (not `from conans import os`)
-
 * add GCC 7.2
-
 * add Xcode 9
-
 * remove Xcode 8.2
+* adding MinGW to CI
+* use version ranges for all dependencies
+* remove build tool packages from all `build_requires`
+* make all PATH modifications from build tools optional
+* replace "if windows" with "if visual studio"
+* rename downloaded sources directory to "sources"
+* use new conanfile attribute to make "sources" explicit
+* add some standardized logging in recipes
+* add verbosity of conan package tools to see exact build options in log
+* abstract out all the code in build.py somehow
 
-* adding MinGW
+## Cosmetic
+* new default content on README's, probably just link to Community page
+* add link to `community repo`
+* change licensing in conanfile to name
+* replace version-specific bintray badge in readme with latest (maybe)
+* add link on readme to new community/issues page
