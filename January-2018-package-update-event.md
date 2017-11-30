@@ -1,5 +1,6 @@
-Conan 1.0 gonna be released somewhen in December 2017 / January 2017, introducing major and breaking changes.
-Bincrafters team will be updating majority of recipes in order to ensure nothing is broken.
+Conan 1.0 gonna be released somewhen in December 2017 / January 2017, introducing a variety of cosmetic and maintainability improvements, and a few breaking changes for a few packages.
+
+Bincrafters team will be updating majority of recipes in order to ensure none of the existing `stable` branch packages are broken.
 
 # check list
 ## Functional
