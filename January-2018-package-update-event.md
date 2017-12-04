@@ -9,16 +9,17 @@ Bincrafters team will be updating majority of recipes in order to ensure none of
 * add GCC 7.2
 * add Xcode 9
 * remove Xcode 8.2
-* adding MinGW to CI
+* add MinGW to CI
 * use version ranges for all dependencies
 * remove build tool packages from all `build_requires`
 * make all PATH modifications from build tools optional
-* replace "if windows" with "if visual studio"
+* replace `if windows` with `if visual studio`
 * rename downloaded sources directory to "sources"
 * use new conanfile attribute to make "sources" explicit
 * add some standardized logging in recipes
 * add verbosity of conan package tools to see exact build options in log
 * abstract out all the code in build.py somehow
+* remove/replace deprecated conan methods (e.g. `ConfigureEnvironment`, conan_info(), `config()`, `dev_requires`, etc.)
 
 ## Cosmetic
 * minor style adjustments: fix pep8, linter warnings, trailing spaces, etc.
