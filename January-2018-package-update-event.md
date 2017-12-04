@@ -19,7 +19,7 @@ Bincrafters team will be updating majority of recipes in order to ensure none of
 * add some standardized logging in recipes
 * add verbosity of conan package tools to see exact build options in log
 * abstract out all the code in build.py somehow
-* remove/replace deprecated conan methods (e.g. `ConfigureEnvironment`, conan_info(), `config()`, `dev_requires`, etc.)
+* remove/replace deprecated conan methods (e.g. `ConfigureEnvironment`, `conan_info()`, `config()`, `dev_requires`, etc.)
 
 ## Cosmetic
 * minor style adjustments: fix pep8, linter warnings, trailing spaces, etc.
