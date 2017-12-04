@@ -20,6 +20,8 @@ Bincrafters team will be updating majority of recipes in order to ensure none of
 * abstract out all the code in build.py somehow
 
 ## Cosmetic
+* minor style adjustments: fix pep8, linter warnings, trailing spaces, etc.
+* check for "somelib" and replace with actual contents (alternative - use readme generator)
 * new default content on README's, probably just link to Community page
 * on github repositories, use website field (point to community page)
 * add link to `community repo`
@@ -32,3 +34,4 @@ Bincrafters team will be updating majority of recipes in order to ensure none of
 * add iOS builds?
 * add Android builds?
 * add Raspberry Pi builds?
+* license badges?
