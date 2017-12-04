@@ -12,6 +12,8 @@
 * [bincrafters blog](https://bincrafters.github.io/)
 * [bincrafters twitter](https://twitter.com/bincrafters)
 * [bincrafters patreon](https://www.patreon.com/bincrafters)
+* [bincrafters OpenCollective](https://opencollective.com/bincrafters)
+* [bincrafters DockerHub](https://hub.docker.com/u/bincrafters/)
 * [conan wishlist](https://github.com/conan-io/wishlist/issues)
 * [conan center submission guidelines](http://docs.conan.io/en/latest/packaging/bintray/conan_center_guide.html)
 
