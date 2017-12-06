@@ -1,6 +1,8 @@
 ## build.py
 The standard for this file is fully generic and requires no modifications between libraries. Of course, some libraries are special, but it's very helpful for libraries to use the generic template when possible.
 
+Do not use `--build missing` in your `build.py` files.  This is not the default for a reason.  It might be useful to turn this on temporarily for testing, but it should not be left turned on in `build.py` long-term. 
+
 ## appveyor.yml
 The standard for this file is fully generic and requires no modifications between libraries.  Of course, some libraries are special, but it's very helpful for libraries to use the generic template when possible. 
 
