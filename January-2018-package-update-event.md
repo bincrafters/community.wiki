@@ -38,3 +38,4 @@ Bincrafters team will be updating majority of recipes in order to ensure none of
 * add Android builds?
 * add Raspberry Pi builds?
 * license badges?
+* add arm builds - ci provided by worksonarm.com
