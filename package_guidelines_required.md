@@ -28,29 +28,58 @@ The notation shown below is used for publishing packages where the original libr
 #### Packages without semantic versioning
 The same notation is used for publishing packages where the original library does have official releases, but does not use semantic versioning. In this case, the version number is the one provided from the original library. In the case of msys2_installer, the library happens to use a datestamp:
 
-    `msys2_installer/20161025@bincrafters/stable` 
+    msys2_installer/20161025@bincrafters/stable 
 
-#### Conan “latest” version convention
+#### Conan "latest" version convention
 In some cases a version alias of “latest” is added to packages. Users can reference this version in requirements as shown in the example below to get the latest release without specifying a specific version or range:
 
-    `msys2_installer/latest@bincrafters/stable`
+    msys2_installer/latest@bincrafters/stable
 
 ** Note that using the latest alias will cause your projects to download and use an updated version as soon as it becomes available. Such library updates can potentially be breaking, so users should consider this before referencing the latest alias in a project.
 
-### general
+### CMake
 The template repository now features `CMakeLists.txt` template, which is listed in an `export` in the template `conanfile.txt`.  This is a wrapper that should be used when building all libraries which use CMake for the build, even when it has no dependencies.  You can tweak and add flags in this file, but most times it just serves to enforce the "Conan-managed" settings and attributes during the build. 
 
 https://github.com/bincrafters/conan-templates/blob/master/CMakeLists.txt
+
+
+### settings.arch
+don't assume there are only two architectures - x86 and x64
+there are at least many variations of ARM (even on Windows, yes)
+don't write conditions like:
+
+  flags = "-m32" if self.settings.arch = 'x86' else = "-m64"
+
+better approach:
+
+flags = {'x86': '-m32', 'x86_64': '-m64'}.get(str(self.settings.arch))
+
+### settings.os and settings.arch
+Don't restrict operating system and arch with the following strategy, even though I think this is in the Conan documentation as a suggestion.  It turns out that this prevents cross-building scenarios. 
+
+    settings = {"os" : ["Windows", "Macos", "Linux"], "arch" : ["x86_64"]}
+
+Instead, do this: 
+```
+    def config_options(self):
+        # Checking against self.settings.* would prevent cross-building profiles from working
+        if tools.detected_architecture() != "x86_64":
+            raise Exception("Unsupported Architecture.  This package currently only supports x86_64.")
+        if platform.system() not in ["Windows", "Darwin", "Linux"]:
+            raise Exception("Unsupported System. This package currently only support Linux/Darwin/Windows")
+```
+
+### settings.compiler
 
 ### source() method
 
 1. Favor `tools.get()` on an archive over git clone. 
 1. Most times you can use a `.tar.gz` for windows and linux 
-1. Validate checksums when they are provided, pass as paramter to `tools.get()`
+1. Validate checksums when they are provided by upstream, pass as parameter to `tools.get()`
 1. We have a convention now: rename the directory that gets extracted or downloaded to "sources".  This simplifies several elements in our standard recipes. There's a feature request in progress to add a param to `tools.get()` to automate this. 
 
 ### package() method
-1. Don't do `with tools.chdir("sources")`, it doesn't do what you want it to
+Don't do `with tools.chdir("sources")`, it doesn't do what you want it to
 
 ## README.MD & LICENSE.MD
 ### General
