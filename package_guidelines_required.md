@@ -70,6 +70,13 @@ Instead, do this:
 ```
 
 ### settings.compiler
+Windows does not necessarily imply Visual Studio, there are at least GCC (e.g. MinGW) and Clang for Windows.  Thus, don't write conditions like:  
+    if self.settings.os == "Windows": 
+        self.run("cl")
+
+write instead:  
+    if self.settings.compiler == "Visual Studio": 
+        self.run("cl")
 
 ### source() method
 
