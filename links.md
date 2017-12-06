@@ -25,6 +25,7 @@
 # other projects (non-packages)
 
 * [Visual Studio extension for Conan](https://github.com/bincrafters/conan-vs-extension)
+* [envy](https://github.com/bincrafters/envy)
 * [git-ws](https://github.com/bincrafters/git-ws)
 * [conan config](https://github.com/bincrafters/conan-config)
 * [Azure demo](https://github.com/bincrafters/azure-iot-sdk-demo-conan)
