@@ -7,26 +7,8 @@ The standard for this file is fully generic and requires no modifications betwee
 ### .travis.yml
 The standard for this file is fully generic and requires no modifications between libraries. Of course, some libraries are special, but it's very helpful for libraries to use the generic template when possible.
 
-### ci credentials
-Whenever you add a repo to travis or appveyor for building, notify @solvingj or @uilianries, or @grafikrobot and they will add the bintray credentials as the environment variables CONAN_LOGIN_USERNAME and CONAN_PASSWORD.   Please don't use your own credentials 
-
 ### LICENSE
 The policy has on LICENSE has changed recently. Bincrafters recipe files should always be MIT license, and that is what should exist in the repository in a file by the name `LICENSE`. 
-
-
-### package dependencies
-1. Use version ranges for dependencies on Bincrafters packages rather than hardcoding version numbers
-
-1. Only use dependencies from conan-center or bincrafters.  If you need a dependency which is in transit, or someone else's repository, we need to copy it, standardize it, and re-publish it under bincrafters. 
-
-1.  Always reference the `stable` branch of a dependency.  There are exceptions, including Boost, and potentially Qt in the future, but use `stable` otherwise. 
-
-### git submodules
-A proper package defines all of it's dependencies via the Conan `requirements` mechanism.  Unfortunately, for any package we might want to build, almost none of the dependencies will be in Conan Center, or even Bincrafters (yet).  
-
-Many C++ projects use git-submodules. While it is convenient to write the Conan package so that the `source()` method does a `git clone --recurse`, it would be better to go forward and create a Conan recipe and package for each dependency, and then return to the original package of interest once this effort is complete.  This builds towards a better long-term future, because those little dependencies are very likely to show up in the dependency tree of numerous other future packages. 
-
-However, this is extremely time-consuming and overwhelming however when all you want to do is package "the library". But, by working together as a team in concert, Bincrafters can actually tackle a library and all of it's dependencies in potentially in a few hours.  This is intended to be the packaging paradigm moving forward. 
 
 ## conanfile.py
 ### url
