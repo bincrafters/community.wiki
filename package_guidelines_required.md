@@ -1,13 +1,13 @@
-### build.py
+## build.py
 The standard for this file is fully generic and requires no modifications between libraries. Of course, some libraries are special, but it's very helpful for libraries to use the generic template when possible.
 
-### appveyor.yml
+## appveyor.yml
 The standard for this file is fully generic and requires no modifications between libraries.  Of course, some libraries are special, but it's very helpful for libraries to use the generic template when possible. 
 
-### .travis.yml
+## .travis.yml
 The standard for this file is fully generic and requires no modifications between libraries. Of course, some libraries are special, but it's very helpful for libraries to use the generic template when possible.
 
-### LICENSE
+## LICENSE
 The policy has on LICENSE has changed recently. Bincrafters recipe files should always be MIT license, and that is what should exist in the repository in a file by the name `LICENSE`. 
 
 ## conanfile.py
@@ -51,6 +51,11 @@ https://github.com/bincrafters/conan-templates/blob/master/CMakeLists.txt
 1. Don't do `with tools.chdir("sources")`, it doesn't do what you want it to
 
 ## README.MD
+### General
+Please use the README generator from @sigmoidal for new projects: <need link here>
+
+Please make all references in the readme to the stable branch. There are multiple reasons for this, not the least of which is that it's easier to manage and automate. 
+
 ### Badges
 Please try to add the following banners after you've got the recipe mostly working: 
 1. Bintray - Use the _latest
