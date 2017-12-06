@@ -23,3 +23,4 @@ https://github.com/bincrafters/conan-templates
 1. Get Bintray credentials added in CI: [See This Card](https://trello.com/c/DkTGOghM)
 1. Once the package appears on Bintray, add the metadata via Bintray UI
 1. To make a contribution to a project, you must fork it and submit a PR
+
