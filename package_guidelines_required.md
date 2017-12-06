@@ -42,19 +42,27 @@ The template repository now features `CMakeLists.txt` template, which is listed 
 
 https://github.com/bincrafters/conan-templates/blob/master/CMakeLists.txt
 
+### settings.compiler
+Windows does not necessarily imply Visual Studio, there are at least GCC (e.g. MinGW) and Clang for Windows.  Thus, don't write conditions like:  
+
+    if self.settings.os == "Windows": 
+        self.run("cl")
+
+write instead:  
+
+    if self.settings.compiler == "Visual Studio": 
+        self.run("cl")
 
 ### settings.arch
-don't assume there are only two architectures - x86 and x64
-there are at least many variations of ARM (even on Windows, yes)
-don't write conditions like:
+Don't assume there are only two architectures like x86 and x64, there are at least many variations of ARM (even on Windows, yes) so don't write conditions like:
 
-  flags = "-m32" if self.settings.arch = 'x86' else = "-m64"
+    flags = "-m32" if self.settings.arch = 'x86' else = "-m64"
 
-better approach:
+write instead:  
 
-flags = {'x86': '-m32', 'x86_64': '-m64'}.get(str(self.settings.arch))
+    flags = {'x86': '-m32', 'x86_64': '-m64'}.get(str(self.settings.arch))
 
-### settings.os and settings.arch
+### settings - restrictions
 Don't restrict operating system and arch with the following strategy, even though I think this is in the Conan documentation as a suggestion.  It turns out that this prevents cross-building scenarios. 
 
     settings = {"os" : ["Windows", "Macos", "Linux"], "arch" : ["x86_64"]}
@@ -68,15 +76,6 @@ Instead, do this:
         if platform.system() not in ["Windows", "Darwin", "Linux"]:
             raise Exception("Unsupported System. This package currently only support Linux/Darwin/Windows")
 ```
-
-### settings.compiler
-Windows does not necessarily imply Visual Studio, there are at least GCC (e.g. MinGW) and Clang for Windows.  Thus, don't write conditions like:  
-    if self.settings.os == "Windows": 
-        self.run("cl")
-
-write instead:  
-    if self.settings.compiler == "Visual Studio": 
-        self.run("cl")
 
 ### source() method
 
