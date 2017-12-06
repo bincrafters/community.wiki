@@ -15,7 +15,7 @@ And then use qualified method calls on statics... so  `tools.download()`
 For people new to conan, it's not obvious where unqualified method calls are coming from. 
 
 ### ci credentials
-Whenever you add a repo to travis or appveyor for building, notify @solvingj or @uilianries, or @grafikrobot and they will add the bintray credentials as the environment variables CONAN_LOGIN_USERNAME and CONAN_PASSWORD.   Please don't use your own credentials 
+Whenever you add a repo to travis or appveyor for building, notify @solvingj or @uilianries, or @grafikrobot and they will add the bintray credentials as the environment variables `CONAN_LOGIN_USERNAME` and `CONAN_PASSWORD`.   Please don't use your own credentials 
 
 ### package dependencies
 1. Use version ranges for dependencies on Bincrafters packages rather than hardcoding version numbers
