@@ -65,5 +65,9 @@ Please try to add the following banners after you've got the recipe mostly worki
 The following additional license badge is optional, please see LICENSE note above:
 https://gist.github.com/lukas-h/2a5d00690736b4c3a7ba
 
+## test_package
 
+Our standard for test_package are nice in that you only need to change `test_package.cpp` contents in most cases. The `conanfile.py` and `CMakeLists.txt` are made to be generic.  Special circumstances might require some changes to the other files such as for C only libraries, but try to avoid if possible.
+
+Please write the actual minimum contents of a file you can to prove that `include` and linking works.  Do not use examples from the author, do not test that methods do the right thing. Do not use a test framework, even Catch.  Just use a `main()` method that gets fun from the `test()` method in `conanfile.py`.  
 
