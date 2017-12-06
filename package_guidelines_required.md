@@ -80,6 +80,8 @@ Apart from the README.md generated, a LICENSE.md file with an MIT license will b
 Remember to rerun ```conan-readme-generator``` if you make changes to your recipe or you add CI to your repository.
 You can also use your own template (see the command line options with ```conan-readme-generator --help```.
 
+The generator will automatically add to your README.md suitable Appveyor and Travis badges, provided this is setup properly.
+
 ### Badges
 Please try to add the following banners after you've got the recipe mostly working: 
 1. Bintray - Use the _latest
