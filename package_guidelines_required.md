@@ -52,11 +52,33 @@ https://github.com/bincrafters/conan-templates/blob/master/CMakeLists.txt
 ### package() method
 1. Don't do `with tools.chdir("sources")`, it doesn't do what you want it to
 
-## README.MD
+## README.MD & LICENSE.MD
 ### General
-Please use the README generator from @sigmoidal for new projects: <need link here>
+Please use the bincrafter's README generator to generate a README.md and LICENSE.md for your conan recipe repository.
 
-Please make all references in the readme to the stable branch. There are multiple reasons for this, not the least of which is that it's easier to manage and automate. 
+The tool can be downloaded from: https://github.com/bincrafters/conan-readme-generator
+
+To install it, clone the repository and use pip to install it locally:
+```
+git clone https://github.com/bincrafters/conan-readme-generator
+cd conan-readme-generator
+pip install .
+```
+You need a working "git" installation in your environment PATH.
+
+To use it you need to: 
+
+* ```cd your-conan-recipe-project```
+* optionally checkout the branch you want to generate a README.md for. 
+* Just execute: ```conan-readme-generator```
+
+Note that a valid conan recipe (conanfile.py) must be present in the directory you execute the generator in.
+
+Also be aware that the generator will overwrite your existing README.md.
+
+Apart from the README.md generated, a LICENSE.md file with an MIT license will be generated.
+Remember to rerun ```conan-readme-generator``` if you make changes to your recipe or you add CI to your repository.
+You can also use your own template (see the command line options with ```conan-readme-generator --help```.
 
 ### Badges
 Please try to add the following banners after you've got the recipe mostly working: 
