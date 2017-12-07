@@ -37,5 +37,6 @@ Bincrafters team will be updating majority of recipes in order to ensure none of
 * add iOS builds?
 * add Android builds?
 * add Raspberry Pi builds?
+* add UWP/WindowsStore/WindowsPhone/WindowsRT builds?
 * license badges?
 * add arm builds - ci provided by worksonarm.com
