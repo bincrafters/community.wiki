@@ -1,7 +1,26 @@
 ## build.py
 The standard for this file is fully generic and requires no modifications between libraries. Of course, some libraries are special, but it's very helpful for libraries to use the generic template when possible.
 
+### `--build missing`
 Do not use `--build missing` in your `build.py` files.  This is not the default for a reason.  It might be useful to turn this on temporarily for testing, but it should not be left turned on in `build.py` long-term. 
+
+### filtering builds
+Please pull out filter logic into a separate function which return bools, and use python's "filter" method. Example: 
+```python
+def _is_valid_abi(build):
+    compiler = build.settings['compiler']
+    version = build.settings['compiler.version']
+    libcxx = build.settings['compiler.libcxx']
+    if compiler == 'gcc' and float(version) > 5:
+        return libcxx == 'libstdc++11'
+    return True
+```
+And then in the `if __name__ == "__main__":` block: 
+```
+    builder.add_common_builds(shared_option_name=name + ":shared")
+    if get_os() == "Linux":
+        builder.builds = filter(_is_valid_abi, builder)
+```
 
 ## appveyor.yml
 The standard for this file is fully generic and requires no modifications between libraries.  Of course, some libraries are special, but it's very helpful for libraries to use the generic template when possible. 
