@@ -4,7 +4,8 @@ Bincrafters team will be updating majority of recipes in order to ensure none of
 
 # check list
 ## Functional
-* ensure `import os` statement is used (not `from conans import os`)
+* deprecation: replace `conanfile_directory` with ` source_folder` or `build_folder`
+* deprecation: ensure `import os` statement is used (not `from conans import os`)
 * ensure `FindXXX.cmake` is exported and works (if available)
 * add GCC 7.2
 * add Xcode 9
