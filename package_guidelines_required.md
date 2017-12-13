@@ -19,7 +19,7 @@ And then in the `if __name__ == "__main__":` block:
 ```
     builder.add_common_builds(shared_option_name=name + ":shared")
     if get_os() == "Linux":
-        builder.builds = filter(_is_valid_abi, builder)
+        builder.builds = filter(_is_valid_abi, builder.builds)
 ```
 
 ## appveyor.yml
