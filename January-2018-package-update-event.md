@@ -36,6 +36,7 @@ Bincrafters team will be updating majority of recipes in order to ensure none of
 * replace version-specific bintray badge in readme with latest (maybe)
 * add link on readme to new community/issues page
 * add author to `conanfile.py`: `author = "Bincrafters <bincrafters@gmail.com>"`
+* add line in `build.py` for additional conan repo (for users to test under their own github)
 
 ## questionable
 
