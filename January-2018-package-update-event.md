@@ -31,6 +31,7 @@ Bincrafters team will be updating majority of recipes in order to ensure none of
 * on github repositories, use website field (point to community page)
 * add link to `community repo`
 * change licensing in conanfile to name of license such as "MIT"
+* change license filename to LICENSE.md
 * replace version-specific bintray badge in readme with latest (maybe)
 * add link on readme to new community/issues page
 * add author to `conanfile.py`: `author = "Bincrafters <bincrafters@gmail.com>"`
