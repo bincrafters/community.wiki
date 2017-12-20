@@ -1,6 +1,6 @@
 # Introduction
 
-Welcome to the Common README for Bincrafters git repositories. 
+Welcome to the Common README for Bincrafters GIT repositories. 
 
 # Conan.io and Bincrafters
 
