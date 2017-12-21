@@ -2,9 +2,9 @@
 
 Bincrafters repositories hold several files which are used for creating Conan.io packages for C and C++ libraries. To learn more about Conan.io and the Bincrafters team, please visit the pages below:
 
-[Introdution to Conan.io](http://bincrafters.readthedocs.io/en/latest/introduction_to_conan.html)
+[Introduction to Conan.io](http://bincrafters.readthedocs.io/en/latest/introduction_to_conan.html)
 
-[Introdution to Bincrafters](http://bincrafters.readthedocs.io/en/latest/introduction_to_bincrafters.html)
+[Introduction to Bincrafters](http://bincrafters.readthedocs.io/en/latest/introduction_to_bincrafters.html)
 
 ## Using Bincrafters Packages
 
@@ -16,4 +16,4 @@ If you're only interested in using one or more of our Conan packages, please vis
 
 If you're interested in creating packages for yourself, or contributing to Bincrafters packages, please visit our Contributing page: 
 
-[Contributing to Packages with Conan.io](http://bincrafters.readthedocs.io/en/latest/contributing.html)
+[Contributing to Packages with Conan.io](http://bincrafters.readthedocs.io/en/latest/contributing_to_packages.html)
