@@ -1,5 +1,3 @@
-Welcome to the Common README for Bincrafters GIT repositories. 
-
 ## Introduction to Conan.io and Bincrafters
 
 Bincrafters repositories hold several files which are used for creating Conan.io packages for C and C++ libraries. To learn more about Conan.io and the Bincrafters team, please visit our About page:
