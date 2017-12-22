@@ -19,7 +19,8 @@ Bincrafters team will be updating majority of recipes in order to ensure none of
 * remove build tool packages from all `build_requires`
 * replace `if windows` with `if visual studio`
 * add some standardized logging in recipes
-* remove/replace deprecated conan methods (e.g. `ConfigureEnvironment`, `conan_info()`, `config()`, `dev_requires`, etc.)
+* remove/replace deprecated conan methods 
+** (e.g. `ConfigureEnvironment`, `conan_info()`, `config()`, `dev_requires`, etc.)
 * ensure FindXXX.cmake and xxx.pc (pkg-config) files are exported, if applicable
 * deprecation: replace `conanfile_directory` with ` source_folder` or `build_folder`
 * deprecation: ensure `import os` statement is used (not `from conans import os`)
