@@ -12,19 +12,19 @@ Bincrafters team will be updating majority of recipes in order to ensure none of
 * add Clang 5.0
 * remove Xcode 8.2
 ### conanfile.py
+* add attribute `source_subfolder = "sources"`
+* rename downloaded sources directory to "sources" in `source()` method
 * use version ranges for all dependencies
 * remove build tool packages from all `build_requires`
-* make all PATH modifications from build tools optional
 * replace `if windows` with `if visual studio`
-* rename downloaded sources directory to "sources"
-* use new conanfile attribute to make "sources" explicit
 * add some standardized logging in recipes
-* add verbosity of conan package tools to see exact build options in log
-* abstract out all the code in build.py somehow
 * remove/replace deprecated conan methods (e.g. `ConfigureEnvironment`, `conan_info()`, `config()`, `dev_requires`, etc.)
 * ensure FindXXX.cmake and xxx.pc (pkg-config) files are exported, if applicable
 * deprecation: replace `conanfile_directory` with ` source_folder` or `build_folder`
 * deprecation: ensure `import os` statement is used (not `from conans import os`)
+* make all PATH modifications from build tools optional
+### build.py
+* abstract out all the code in build.py somehow
 
 ## Cosmetic
 * use parens style for `requires = (` rather than `, \`
