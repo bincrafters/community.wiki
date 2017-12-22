@@ -29,7 +29,7 @@ Bincrafters team will be updating majority of recipes in order to ensure none of
 * abstract out all the code in build.py somehow
 
 ## Cosmetic
-* use parens style for `requires = (` rather than `, \`
+* use parens style for `requires = (` rather than appending each line with `\`
 * minor style adjustments: fix pep8, linter warnings, trailing spaces, etc.
 * check for "somelib" and replace with actual contents (alternative - use readme generator)
 * new default content on README's, probably just link to Community page
