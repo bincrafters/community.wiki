@@ -29,13 +29,19 @@ Bincrafters team will be updating majority of recipes in order to ensure none of
 * abstract out all the code in build.py somehow
 
 ## Cosmetic
+### On Github
+* add the original library homepage on Github project page
+### conanfile.py
+* change licensing in conanfile to name of license such as "MIT"
 * use parens style for `requires = (` rather than appending each line with `\`
 * minor style adjustments: fix pep8, linter warnings, trailing spaces, etc.
-* check for "somelib" and replace with actual contents (alternative - use readme generator)
-* new default content on README's, probably just link to Community page
-* on github repositories, use website field (point to community page)
-* add link to `community repo`
-* change licensing in conanfile to name of license such as "MIT"
+### README.md
+* Use new template
+  * Put correct badge URLs in table
+  * Ensure Travis badge uses `stable` branch always
+  * Ensure Bintray badge uses `latest`
+
+### Licensing
 * change license filename to LICENSE.md
 * change license to be captured via "exports" attribute 
 * replace version-specific bintray badge in readme with latest (maybe)
