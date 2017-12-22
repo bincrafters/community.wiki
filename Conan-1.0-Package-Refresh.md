@@ -7,6 +7,7 @@ Bincrafters team will be updating majority of recipes in order to ensure none of
 ### appveyor.yml
 * add MinGW to CI
 ### .travis.yml
+* remove dot versions from GCC (except 4.x)
 * add GCC 7
 * add Xcode 9
 * add Clang 5.0
