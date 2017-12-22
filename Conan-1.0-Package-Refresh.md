@@ -4,14 +4,14 @@ Bincrafters team will be updating majority of recipes in order to ensure none of
 
 # check list
 ## Functional
-* deprecation: replace `conanfile_directory` with ` source_folder` or `build_folder`
-* deprecation: ensure `import os` statement is used (not `from conans import os`)
-* ensure `FindXXX.cmake` is exported and works (if available)
+### appveyor.yml
+* add MinGW to CI
+### .travis.yml
 * add GCC 7
 * add Xcode 9
 * add Clang 5.0
 * remove Xcode 8.2
-* add MinGW to CI
+### conanfile.py
 * use version ranges for all dependencies
 * remove build tool packages from all `build_requires`
 * make all PATH modifications from build tools optional
@@ -23,8 +23,11 @@ Bincrafters team will be updating majority of recipes in order to ensure none of
 * abstract out all the code in build.py somehow
 * remove/replace deprecated conan methods (e.g. `ConfigureEnvironment`, `conan_info()`, `config()`, `dev_requires`, etc.)
 * ensure FindXXX.cmake and xxx.pc (pkg-config) files are exported, if applicable
+* deprecation: replace `conanfile_directory` with ` source_folder` or `build_folder`
+* deprecation: ensure `import os` statement is used (not `from conans import os`)
 
 ## Cosmetic
+* use parens style for `requires = (` rather than `, \`
 * minor style adjustments: fix pep8, linter warnings, trailing spaces, etc.
 * check for "somelib" and replace with actual contents (alternative - use readme generator)
 * new default content on README's, probably just link to Community page
