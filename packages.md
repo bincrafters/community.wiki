@@ -35,6 +35,7 @@
 ## XML
 
 * [expat](https://github.com/bincrafters/conan-expat)
+* [libxml2](https://github.com/bincrafters/conan-libxml2)
 
 ## JSON
 
