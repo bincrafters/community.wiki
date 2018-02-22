@@ -34,11 +34,14 @@ if __name__ == "__main__":
     builder.run()
 ```
 in order to build locally, you need ninja_installer in your profile. first, create new profile for ninja:
+
 `conan profile new --detect`
+
 then put the following into the profile (_$HOME/.conan/profiles/ninja)_:
 ```
 [build_requires]
 ninja_installer/1.8.2@bincrafters/stable
 ```
 then to build locally with ninja run:
+
 `conan create . bincrafters/testing -p ninja`
