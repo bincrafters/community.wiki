@@ -25,8 +25,8 @@
 
 # trello [not used anymore]
 
-* [conan active packages](https://trello.com/b/x2CLxpaI/conan-active-packages)
-* [package backlog](https://trello.com/b/iFeFCPwa/conanio-package-backlog-looking-for-contributors)
-* [package guidelines](https://trello.com/b/DOcjM1rt/package-guidelines)
-* [boost](https://trello.com/b/xHH5FJeB/conan-boost)
-* [Qt](https://trello.com/b/RUPm8fex/conan-qt)
+* ~~[conan active packages](https://trello.com/b/x2CLxpaI/conan-active-packages)~~
+* ~~[package backlog](https://trello.com/b/iFeFCPwa/conanio-package-backlog-looking-for-contributors)~~
+* ~~[package guidelines](https://trello.com/b/DOcjM1rt/package-guidelines)~~
+* ~~[boost](https://trello.com/b/xHH5FJeB/conan-boost)~~
+* ~~[Qt](https://trello.com/b/RUPm8fex/conan-qt)~~
