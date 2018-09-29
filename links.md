@@ -1,11 +1,3 @@
-# trello
-
-* [conan active packages](https://trello.com/b/x2CLxpaI/conan-active-packages)
-* [package backlog](https://trello.com/b/iFeFCPwa/conanio-package-backlog-looking-for-contributors)
-* [package guidelines](https://trello.com/b/DOcjM1rt/package-guidelines)
-* [boost](https://trello.com/b/xHH5FJeB/conan-boost)
-* [Qt](https://trello.com/b/RUPm8fex/conan-qt)
-
 # misc
 
 * [pull requests](https://github.com/pulls?utf8=%E2%9C%93&q=is%3Aopen+is%3Apr+archived%3Afalse+user%3Abincrafters+)
@@ -30,3 +22,11 @@
 * [git-ws](https://github.com/bincrafters/git-ws)
 * [conan config](https://github.com/bincrafters/conan-config)
 * [Azure demo](https://github.com/bincrafters/azure-iot-sdk-demo-conan)
+
+# trello [not used anymore]
+
+* [conan active packages](https://trello.com/b/x2CLxpaI/conan-active-packages)
+* [package backlog](https://trello.com/b/iFeFCPwa/conanio-package-backlog-looking-for-contributors)
+* [package guidelines](https://trello.com/b/DOcjM1rt/package-guidelines)
+* [boost](https://trello.com/b/xHH5FJeB/conan-boost)
+* [Qt](https://trello.com/b/RUPm8fex/conan-qt)
