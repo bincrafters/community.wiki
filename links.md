@@ -8,6 +8,7 @@
 
 # misc
 
+* [pull requests](https://github.com/pulls?utf8=%E2%9C%93&q=is%3Aopen+is%3Apr+archived%3Afalse+user%3Abincrafters+)
 * [bincrafters tracking](https://docs.google.com/spreadsheets/u/1/d/1RAqqtgLKTgXDpmfXyUHJtCeO2CZNMUfUZMCL0t8BzsA/edit?usp=sheets_home&ths=true)
 * [bincrafters blog](https://bincrafters.github.io/)
 * [bincrafters twitter](https://twitter.com/bincrafters)
